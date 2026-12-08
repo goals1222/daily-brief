@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goals1222.github.io/daily-brief/sitemap.xml
