@@ -204,7 +204,7 @@ svg{display:block}
 .rk{font-family:'Barlow Condensed',sans-serif;font-size:24px;line-height:1;color:var(--ink-3);width:21px;flex:none}
 .rank li:first-child .rk{color:var(--accent)}
 .rt{font-size:13.5px;line-height:1.45;font-weight:600;flex:1;min-width:0;word-break:keep-all}
-.rv{font-family:'JetBrains Mono',monospace;font-size:9.5px;color:var(--ink-3);flex:none;padding-top:3px}
+.rv{display:none}
 
 .market{--mk-bg:#1b1712;--mk-fg:#f4ecdb;background:var(--mk-bg);color:var(--mk-fg);padding:16px 16px 14px;margin-bottom:26px;position:relative;overflow:hidden}
 @media (prefers-color-scheme: dark){.market{--mk-bg:#241f19;border:1px solid var(--hair-2)}}
@@ -368,6 +368,7 @@ svg{display:block}
 }
 @media (min-width:700px){
   .mast-seal{display:block}
+  .dateline{padding-right:30px}
   .mid-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .more-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .foot-grid{grid-template-columns:1.3fr 1fr 1fr}
