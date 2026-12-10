@@ -124,7 +124,7 @@ svg{display:block}
 
 /* ---- lead ---- */
 .lead{position:relative;padding-top:22px}
-.lead .art{aspect-ratio:16/9;overflow:hidden;background:var(--paper-2);border:1px solid var(--hair-2);margin-bottom:16px}
+.lead .art{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);border:1px solid var(--hair-2);margin:4px 0 14px}
 .lead .art svg{width:100%;height:100%}
 .kicker{font-size:10.5px;font-weight:700;letter-spacing:.13em;color:var(--navy);margin:0;display:flex;align-items:center;gap:8px;line-height:1.4}
 .kicker::before{content:"";width:16px;height:1px;background:var(--navy);display:inline-block;flex:none}
@@ -144,7 +144,7 @@ svg{display:block}
 /* ---- second read ---- */
 .sub-grid{display:grid;grid-template-columns:minmax(0,1fr);margin-top:26px;border-top:1px solid var(--rule);padding-top:20px}
 .story{position:relative;padding:0 0 20px}
-.story .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--paper-2);border:1px solid var(--hair-2);margin-bottom:11px}
+.story .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--paper-2);border:1px solid var(--hair-2);margin-bottom:11px}
 .story .thumb svg{width:100%;height:100%}
 .story h3{font-family:var(--serif);font-weight:700;font-size:20px;line-height:1.36;margin:8px 0 7px;letter-spacing:-.02em;word-break:keep-all}
 .story .dek{font-size:13px;line-height:1.62;color:var(--ink-3);margin:0 0 8px;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -248,7 +248,7 @@ svg{display:block}
 .a-time{margin:0 0 0 auto;font-size:9.5px;line-height:1.7;color:var(--ink-4);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .a-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px}
 .fontctl{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--ink-4)}
-.fontctl button{width:28px;height:26px;border:1px solid var(--hair-2);background:none;color:var(--ink);font-family:var(--serif);font-size:12px;cursor:pointer}
+.fontctl button{width:34px;height:26px;white-space:nowrap;border:1px solid var(--hair-2);background:none;color:var(--ink);font-family:var(--serif);font-size:12px;cursor:pointer}
 .fontctl button:disabled{opacity:.35}
 .fontctl b{font-size:10px;min-width:34px;font-variant-numeric:tabular-nums;font-weight:600}
 .bm{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--hair-2);background:none;color:var(--ink-2);font-size:11px;padding:6px 10px;cursor:pointer}
@@ -2362,10 +2362,10 @@ svg{display:block}
   }
   function leadCard(a){
     return '<article class="lead">' +
-      '<div class="art">' + artOf(a) + '</div>' +
       '<p class="kicker">' + esc(a.kicker) + '</p>' +
       '<h2>' + esc(a.title) + '</h2>' +
       '<p class="dek">' + esc(a.dek) + '</p>' +
+      '<div class="art">' + artOf(a) + '</div>' +
       '<p class="meta">' + esc(a.byline) + ' · ' + timeOf(a) + ' · 읽기 ' + a.read + '</p>' +
       hit(a) + '</article>';
   }
